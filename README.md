@@ -28,6 +28,14 @@ The main assistant is the conductor. It routes work to specialist bots, keeps co
 | **Competitor Mapper** | Competitive landscape tracking. |
 | **Outbound Prospecting** | Research and drafts for outbound sales outreach. Sends wait for approval. |
 
+![My bot team, previews blurred](docs/images/bot-team.png)
+
+*My bot team, previews blurred.*
+
+## grok-bridge
+
+The companion open-source tool is [grok-bridge](https://github.com/dasilvat10-stack/grok-bridge), a local/cloud router for Grok. Simple jobs go to local models through Ollama. Heavy ones go to the Grok API. It also exposes an OpenAI-compatible proxy, so existing tools can hook in.
+
 ## Routines
 
 These run on a schedule or on an event, then either notify me or clean themselves up.
